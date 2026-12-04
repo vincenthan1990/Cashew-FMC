@@ -34,7 +34,7 @@ p{margin:0;text-wrap:pretty}
   padding:20px 48px;border-bottom:2px solid var(--green-dark);background:var(--white);
 }
 .brand{display:flex;align-items:center;gap:14px}
-.brand img{height:78px;width:auto;mix-blend-mode:multiply}
+.brand img{height:78px;width:auto}
 .brand-name{font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1;color:var(--green);text-align:center}
 .brand-sub{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:center;padding-top:2px}
 .nav{display:flex;gap:30px;font-size:15px;font-weight:600}
