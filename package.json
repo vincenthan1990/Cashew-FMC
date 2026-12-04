@@ -1,0 +1,19 @@
+{
+  "name": "cashew-fmc-site",
+  "version": "1.4.0",
+  "private": true,
+  "description": "www.cashewfamilyclinic.sg — built from src/ by build.mjs, deployed by GitHub Actions.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs --strict",
+    "shots": "node build.mjs && node tools/screenshots.mjs",
+    "compare": "node build.mjs && node tools/compare.mjs",
+    "extract": "python3 tools/extract.py",
+    "serve": "node build.mjs && node --run serve:only",
+    "serve:only": "cd dist && python3 -m http.server 8000"
+  },
+  "devDependencies": {
+    "playwright": "1.49.1"
+  }
+}

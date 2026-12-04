@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html lang="{{$site.lang}}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>{{$site.title}}</title>
+<meta content="{{$site.description}}" name="description"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&amp;family=Noto+Sans+SC:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<!--@@STYLES@@-->
+</head>
+<body>
+<div class="wrap" id="top">
+<div class="utility">
+<span{{@utility.address}}>{{utility.address}}</span>
+<span{{@utility.hours}}>{{utility.hours}}</span>
+<span class="flag"{{@utility.flag}}>{{utility.flag}}</span>
+</div>
+<header class="header">
+<a aria-label="Cashew Family Medicine Clinic — home" class="brand" href="#home">
+<img alt="" src="assets/cashew-logo.png"/>
+<span>
+<span class="brand-name"{{@header.brand-name}} style="display:block">{{header.brand-name}}</span>
+<span class="brand-sub"{{@header.brand-sub}} style="display:block">{{header.brand-sub}}</span>
+</span>
+</a>
+{{>nav}}
+<div class="header-actions">
+<div aria-label="Language" class="langswitch" role="group">
+<button data-lang="en"{{@header.lang-en}} type="button">{{header.lang-en}}</button>
+<button data-lang="zh"{{@header.lang-zh}} type="button">{{header.lang-zh}}</button>
+</div>
+<a class="header-cta"{{@header.cta}} href="#contact">{{header.cta}}</a>
+</div>
+</header>
+<main class="page" data-title="{{$pages.home.title}}" id="home">
+<section class="hero">
+<div>
+<div class="kicker"{{@home.kicker}}>{{home.kicker}}</div>
+<h1{{@home.h1}}>{{home.h1}}</h1>
+<p class="lede"{{@home.lede}}>{{home.lede}}</p>
+<div class="hero-actions">
+<a class="btn btn-solid"{{@home.link-contact}} href="#contact">{{home.link-contact}}</a>
+<a class="btn btn-line"{{@home.link-hsg}} href="#hsg">{{home.link-hsg}}</a>
+</div>
+<div class="stats">
+<div><div class="stat-n"{{@home.stat-n-1}}>{{home.stat-n-1}}</div><div class="stat-l"{{@home.stat-l-1}}>{{home.stat-l-1}}</div></div>
+<div><div class="stat-n"{{@home.stat-n-2}}>{{home.stat-n-2}}</div><div class="stat-l"{{@home.stat-l-2}}>{{home.stat-l-2}}</div></div>
+<div><div class="stat-n"{{@home.stat-n-3}}>{{home.stat-n-3}}</div><div class="stat-l"{{@home.stat-l-3}}>{{home.stat-l-3}}</div></div>
+</div>
+</div>
+<div class="hero-figure">
+<div class="hero-frame"><img alt="Illustration of a doctor with a family inside the clinic" src="assets/clinic-illustration.png"/></div>
+</div>
+</section>
+{{>schemes}}
+<section class="section">
+<h2{{@home.h2}} style="font-size:44px;letter-spacing:-.025em">{{home.h2}}</h2>
+<div style="height:28px"></div>
+{{>services}}
+<div style="padding-top:28px"><a class="btn btn-line"{{@home.link-services}} href="#services">{{home.link-services}}</a></div>
+</section>
+</main>
+<main class="page" data-title="{{$pages.clinic.title}}" id="clinic">
+<div class="pagehead">
+<div class="kicker"{{@clinic.kicker-1}}>{{clinic.kicker-1}}</div>
+<h1{{@clinic.h1}}>{{clinic.h1}}</h1>
+<p class="lede"{{@clinic.lede}}>{{clinic.lede}}</p>
+</div>
+<section class="section">
+<div class="hero-figure" style="max-width:700px">
+<div class="hero-frame" style="width:100%"><img alt="Illustration of a doctor with a family inside the clinic" src="assets/clinic-illustration.png"/></div>
+</div>
+</section>
+<section class="section section-alt">
+<div class="kicker"{{@clinic.kicker-2}}>{{clinic.kicker-2}}</div>
+<div class="steps">
+<div>
+<div class="step-n"{{@clinic.step-n-1}}>{{clinic.step-n-1}}</div>
+<div class="step-t"{{@clinic.step-t-1}}>{{clinic.step-t-1}}</div>
+<div class="step-b"{{@clinic.step-b-1}}>{{clinic.step-b-1}}</div>
+</div>
+<div>
+<div class="step-n"{{@clinic.step-n-2}}>{{clinic.step-n-2}}</div>
+<div class="step-t"{{@clinic.step-t-2}}>{{clinic.step-t-2}}</div>
+<div class="step-b"{{@clinic.step-b-2}}>{{clinic.step-b-2}}</div>
+</div>
+<div>
+<div class="step-n"{{@clinic.step-n-3}}>{{clinic.step-n-3}}</div>
+<div class="step-t"{{@clinic.step-t-3}}>{{clinic.step-t-3}}</div>
+<div class="step-b"{{@clinic.step-b-3}}>{{clinic.step-b-3}}</div>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="kicker"{{@clinic.kicker-3}}>{{clinic.kicker-3}}</div>
+<h2{{@clinic.h2}} style="font-size:44px;letter-spacing:-.025em;padding-top:12px">{{clinic.h2}}</h2>
+<p class="body"{{@clinic.body}} style="padding-top:18px">{{clinic.body}}</p>
+<div style="padding-top:28px"><a class="btn btn-solid"{{@clinic.link-contact}} href="#contact">{{clinic.link-contact}}</a></div>
+</section>
+</main>
+<main class="page" data-title="{{$pages.about.title}}" id="about">
+<div class="pagehead">
+<div class="kicker"{{@about.kicker-1}}>{{about.kicker-1}}</div>
+<h1{{@about.h1}}>{{about.h1}}</h1>
+</div>
+<section class="split">
+<div class="portrait"><div class="ph"{{@about.ph}}>{{about.ph}}</div></div>
+<div class="split-body">
+<div class="kicker"{{@about.kicker-2}}>{{about.kicker-2}}</div>
+<h2{{@about.h2}}>{{about.h2}}</h2>
+<p class="body"{{@about.body}}>{{about.body}}</p>
+<ul class="marks">
+<li{{@about.li-1}}>{{about.li-1}}</li>
+<li{{@about.li-2}}>{{about.li-2}}</li>
+<li{{@about.li-3}}>{{about.li-3}}</li>
+<li{{@about.li-4}}>{{about.li-4}}</li>
+</ul>
+<div class="note"{{@about.note}} style="padding-top:20px">{{about.note}}</div>
+</div>
+</section>
+</main>
+<main class="page" data-title="{{$pages.services.title}}" id="services">
+<div class="pagehead">
+<div class="kicker"{{@services.kicker}}>{{services.kicker}}</div>
+<h1{{@services.h1}}>{{services.h1}}</h1>
+<p class="lede"{{@services.lede}}>{{services.lede}}</p>
+</div>
+<section class="section">
+{{>services}}
+</section>
+{{>schemes}}
+</main>
+<main class="page" data-title="{{$pages.hsg.title}}" id="hsg">
+<div class="pagehead">
+<div class="kicker"{{@hsg.kicker-1}}>{{hsg.kicker-1}}</div>
+<h1{{@hsg.h1}}>{{hsg.h1}}</h1>
+<p class="lede"{{@hsg.lede}}>{{hsg.lede}}</p>
+</div>
+<section class="section">
+<div class="kicker"{{@hsg.kicker-2}}>{{hsg.kicker-2}}</div>
+<div class="steps">
+<div>
+<div class="step-n"{{@hsg.step-n-1}}>{{hsg.step-n-1}}</div>
+<div class="step-t"{{@hsg.step-t-1}}>{{hsg.step-t-1}}</div>
+<div class="step-b"{{@hsg.step-b-1}}>{{hsg.step-b-1}}</div>
+</div>
+<div>
+<div class="step-n"{{@hsg.step-n-2}}>{{hsg.step-n-2}}</div>
+<div class="step-t"{{@hsg.step-t-2}}>{{hsg.step-t-2}}</div>
+<div class="step-b"{{@hsg.step-b-2}}>{{hsg.step-b-2}}</div>
+</div>
+<div>
+<div class="step-n"{{@hsg.step-n-3}}>{{hsg.step-n-3}}</div>
+<div class="step-t"{{@hsg.step-t-3}}>{{hsg.step-t-3}}</div>
+<div class="step-b"{{@hsg.step-b-3}}>{{hsg.step-b-3}}</div>
+</div>
+</div>
+<div style="padding-top:32px"><a class="btn btn-solid"{{@hsg.link-contact}} href="#contact">{{hsg.link-contact}}</a></div>
+</section>
+{{>schemes}}
+</main>
+<main class="page" data-title="{{$pages.contact.title}}" id="contact">
+<div class="pagehead">
+<div class="kicker"{{@contact.kicker}}>{{contact.kicker}}</div>
+<h1{{@contact.h1}}>{{contact.h1}}</h1>
+</div>
+<section class="section">
+<div class="steps">
+<div>
+<div class="step-n"{{@contact.step-n-1}}>{{contact.step-n-1}}</div>
+<div class="step-t"{{@contact.step-t-1}}>{{contact.step-t-1}}</div>
+<div class="step-b"{{@contact.step-b-1}}>{{contact.step-b-1}}</div>
+</div>
+<div>
+<div class="step-n"{{@contact.step-n-2}}>{{contact.step-n-2}}</div>
+<div class="step-t"{{@contact.step-t-2}}>{{contact.step-t-2}}</div>
+<div class="step-b"{{@contact.step-b-2}}>{{contact.step-b-2}}</div>
+</div>
+<div>
+<div class="step-n"{{@contact.step-n-3}}>{{contact.step-n-3}}</div>
+<div class="step-t"{{@contact.step-t-3}}>{{contact.step-t-3}}</div>
+<div class="step-b"{{@contact.step-b-3}}>{{contact.step-b-3}}</div>
+</div>
+</div>
+</section>
+</main>
+<section class="band">
+<div>
+<h2{{@band.h2}}>{{band.h2}}</h2>
+<p{{@band.p}}>{{band.p}}</p>
+</div>
+<div class="band-card">
+<div class="lines"{{@band.lines}}>{{band.lines}}</div>
+<a class="btn-light"{{@band.link-contact}} href="#contact">{{band.link-contact}}</a>
+<div class="note"{{@band.note}}>{{band.note}}</div>
+</div>
+</section>
+<footer class="footer">
+<span{{@footer.copyright}}>{{footer.copyright}}</span>
+{{>footer-nav}}
+</footer>
+<a aria-label="Back to top" class="totop" href="#home"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="square" stroke-width="2.25" viewbox="0 0 24 24" width="22"><path d="M12 19V5"></path><path d="M5 12l7-7 7 7"></path></svg><span{{@totop.label}}>{{totop.label}}</span></a>
+</div>
+<script>
+/* Cashew — EN / 中文 toggle. Elements carrying data-zh swap innerHTML. */
+(function () {
+  var KEY = "cashew-lang";
+  var nodes = [];
+
+  function collect() {
+    nodes = Array.prototype.slice.call(document.querySelectorAll("[data-zh]"));
+    nodes.forEach(function (el) {
+      if (!el.hasAttribute("data-en")) el.setAttribute("data-en", el.innerHTML);
+    });
+  }
+
+  function apply(lang) {
+    nodes.forEach(function (el) {
+      el.innerHTML = el.getAttribute(lang === "zh" ? "data-zh" : "data-en");
+    });
+    document.documentElement.lang = lang === "zh" ? "zh-SG" : "en";
+    document.body.classList.toggle("lang-zh", lang === "zh");
+    document.querySelectorAll(".langswitch [data-lang]").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === lang));
+    });
+  }
+
+  function read() {
+    try { var v = localStorage.getItem(KEY); return v === "zh" || v === "en" ? v : "en"; }
+    catch (e) { return "en"; }
+  }
+
+  collect();
+  apply(read());
+
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest(".langswitch [data-lang]") : null;
+    if (!b) return;
+    var lang = b.getAttribute("data-lang");
+    try { localStorage.setItem(KEY, lang); } catch (err) {}
+    apply(lang);
+  });
+})();
+
+/* Back-to-top: hidden until the visitor scrolls past the first screen. */
+(function () {
+  var b = document.querySelector(".totop");
+  if (!b) return;
+  function upd() { b.classList.toggle("is-hidden", window.scrollY < window.innerHeight * 0.6); }
+  upd();
+  window.addEventListener("scroll", upd, { passive: true });
+})();
+
+/* Single-file: keep each "page" starting at the top, update the tab title, smooth back-to-top. */
+(function () {
+  var base = " — Cashew Family Medicine Clinic";
+  function sync() {
+    var id = location.hash.slice(1), el = id && document.getElementById(id);
+    if (!el || !el.classList.contains("page")) el = document.getElementById("home");
+    document.title = el.getAttribute("data-title") + base;
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", sync);
+  sync();
+  var t = document.querySelector(".totop");
+  if (t) t.addEventListener("click", function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+})();
+</script>
+</body>
+</html>
