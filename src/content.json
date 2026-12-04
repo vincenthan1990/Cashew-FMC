@@ -1,0 +1,514 @@
+{
+  "_README": "Every string on the site. 'en' is the English; 'zh' is the Chinese shown when a visitor picks 中文. Set zh to null when a string is meant to read the same in both languages; LEAVING THE KEY OUT is treated as a forgotten translation and the build warns. Either may contain inline HTML such as <br>. 'lists' holds copy that appears in more than one place — edit it once here and the build writes it everywhere. Keys are referenced by src/template.html, so renaming one fails the build on purpose.",
+  "site": {
+    "lang": "en",
+    "title": "Cashew Family Medicine Clinic",
+    "titleSuffix": " — Cashew Family Medicine Clinic",
+    "description": "Cashew Family Medicine Clinic at Teck Whye — whole-person family medicine for every age, opening January 2027."
+  },
+  "pages": {
+    "home": {
+      "title": "A family doctor for the long run"
+    },
+    "clinic": {
+      "title": "Our clinic"
+    },
+    "about": {
+      "title": "Your doctor"
+    },
+    "services": {
+      "title": "Services"
+    },
+    "hsg": {
+      "title": "Healthier SG"
+    },
+    "contact": {
+      "title": "Contact Us"
+    }
+  },
+  "lists": {
+    "services": [
+      {
+        "n": "01",
+        "item": {
+          "en": "Healthier SG enrolment",
+          "zh": "Healthier SG 登记"
+        }
+      },
+      {
+        "n": "02",
+        "item": {
+          "en": "Chronic disease management",
+          "zh": "慢性疾病管理"
+        }
+      },
+      {
+        "n": "03",
+        "item": {
+          "en": "Acute / same-day illness",
+          "zh": "急性／当日门诊"
+        }
+      },
+      {
+        "n": "04",
+        "item": {
+          "en": "Childhood vaccinations & development",
+          "zh": "儿童疫苗接种与生长发育"
+        }
+      },
+      {
+        "n": "05",
+        "item": {
+          "en": "Adult & travel vaccinations",
+          "zh": "成人与旅游疫苗接种"
+        }
+      },
+      {
+        "n": "06",
+        "item": {
+          "en": "Health screening",
+          "zh": "健康筛查"
+        }
+      },
+      {
+        "n": "07",
+        "item": {
+          "en": "Women's health",
+          "zh": "妇女健康"
+        }
+      },
+      {
+        "n": "08",
+        "item": {
+          "en": "Elderly care & functional screening",
+          "zh": "乐龄照护与功能评估"
+        }
+      },
+      {
+        "n": "09",
+        "item": {
+          "en": "Mental health",
+          "zh": "心理健康"
+        }
+      },
+      {
+        "n": "10",
+        "item": {
+          "en": "Minor procedures",
+          "zh": "小型手术"
+        }
+      },
+      {
+        "n": "11",
+        "item": {
+          "en": "Paediatrics",
+          "zh": "儿科"
+        }
+      },
+      {
+        "n": "12",
+        "item": {
+          "en": "Medical/Work Permit Examination",
+          "zh": "体检／工作准证体检"
+        }
+      }
+    ],
+    "schemes": [
+      {
+        "en": "Healthier SG",
+        "zh": null
+      },
+      {
+        "en": "CHAS",
+        "zh": "CHAS 社保援助计划"
+      },
+      {
+        "en": "MediSave",
+        "zh": "保健储蓄"
+      },
+      {
+        "en": "Pioneer Generation",
+        "zh": "建国一代"
+      },
+      {
+        "en": "Merdeka Generation",
+        "zh": "立国一代"
+      }
+    ],
+    "nav": [
+      {
+        "href": "#clinic",
+        "label": {
+          "en": "Our clinic",
+          "zh": "诊所简介"
+        }
+      },
+      {
+        "href": "#about",
+        "label": {
+          "en": "Your doctor",
+          "zh": "主治医生"
+        }
+      },
+      {
+        "href": "#services",
+        "label": {
+          "en": "Services",
+          "zh": "服务项目"
+        }
+      },
+      {
+        "href": "#hsg",
+        "label": {
+          "en": "Healthier SG",
+          "zh": null
+        }
+      },
+      {
+        "href": "#contact",
+        "label": {
+          "en": "Contact Us",
+          "zh": "联系我们"
+        }
+      }
+    ]
+  },
+  "strings": {
+    "utility.address": {
+      "en": "151 Jalan Teck Whye #01-21, S680151",
+      "zh": null
+    },
+    "utility.hours": {
+      "en": "Mon-Sun: 9am to 1pm · Mon/Tues/Thurs: 2-5pm, 6-9pm",
+      "zh": "周一至周日：上午9时至下午1时 · 周一 / 周二 / 周四：下午2时–5时，晚上6时–9时"
+    },
+    "utility.flag": {
+      "en": "Opening January 2027",
+      "zh": "2027年1月开业"
+    },
+    "header.brand-name": {
+      "en": "Cashew",
+      "zh": null
+    },
+    "header.brand-sub": {
+      "en": "Family Medicine Clinic",
+      "zh": null
+    },
+    "header.lang-en": {
+      "en": "EN",
+      "zh": null
+    },
+    "header.lang-zh": {
+      "en": "中文",
+      "zh": null
+    },
+    "header.cta": {
+      "en": "Book an appointment",
+      "zh": "预约就诊"
+    },
+    "home.kicker": {
+      "en": "Teck Whye · Cashew Family Medicine Clinic",
+      "zh": "德惠 · 凯秀全科"
+    },
+    "home.h1": {
+      "en": "A family doctor<br>for the long run.",
+      "zh": "值得长期信赖的<br>家庭医生。"
+    },
+    "home.lede": {
+      "en": "Cashew Family Medicine Clinic is helmed by a family medicine specialist (FMS) who is committed to building lasting relationships with your family and providing comprehensive whole-person medical care for patients of all ages and stages of life.",
+      "zh": "凯秀全科由家庭医学专科医生（FMS）主理，致力于与您的家庭建立长久的医患关系，为各个年龄与人生阶段的病人提供全人、全面的医疗照护。"
+    },
+    "home.link-contact": {
+      "en": "Book an appointment",
+      "zh": "预约就诊"
+    },
+    "home.link-hsg": {
+      "en": "Enrol under Healthier SG",
+      "zh": "加入 Healthier SG"
+    },
+    "home.stat-n-1": {
+      "en": "7 days a week",
+      "zh": "每周七天"
+    },
+    "home.stat-l-1": {
+      "en": "Open every morning, plus three afternoons and evenings",
+      "zh": "每天上午应诊，每周三天另设午间与晚间时段"
+    },
+    "home.stat-n-2": {
+      "en": "One doctor",
+      "zh": "同一位医生"
+    },
+    "home.stat-l-2": {
+      "en": "The same specialist for every encounter",
+      "zh": "每次就诊都由同一位专科医生诊治"
+    },
+    "home.stat-n-3": {
+      "en": "EN · 中文",
+      "zh": null
+    },
+    "home.stat-l-3": {
+      "en": "Consultations in English and Mandarin",
+      "zh": "提供英语与华语咨询"
+    },
+    "home.h2": {
+      "en": "What we look after",
+      "zh": "我们的服务范围"
+    },
+    "home.link-services": {
+      "en": "See all services",
+      "zh": "查看全部服务"
+    },
+    "clinic.kicker-1": {
+      "en": "Our clinic",
+      "zh": "诊所简介"
+    },
+    "clinic.h1": {
+      "en": "Teck Whye,<br>from January 2027.",
+      "zh": "德惠，<br>2027年1月开业。"
+    },
+    "clinic.lede": {
+      "en": "A neighbourhood clinic built around continuity: one doctor, one record, and hours that fit around school runs and shift work.",
+      "zh": "一间以延续性照护为核心的邻里诊所：同一位医生、同一份病历，以及配合接送孩子与轮班作息的应诊时间。"
+    },
+    "clinic.kicker-2": {
+      "en": "Visiting us",
+      "zh": "前来就诊"
+    },
+    "clinic.step-n-1": {
+      "en": "01",
+      "zh": null
+    },
+    "clinic.step-t-1": {
+      "en": "Where",
+      "zh": "地点"
+    },
+    "clinic.step-b-1": {
+      "en": "151 Jalan Teck Whye #01-21, Singapore 680151. Ground floor, step-free access.",
+      "zh": "151 Jalan Teck Whye #01-21，新加坡 680151。一楼，无障碍通道。"
+    },
+    "clinic.step-n-2": {
+      "en": "02",
+      "zh": null
+    },
+    "clinic.step-t-2": {
+      "en": "When",
+      "zh": "时间"
+    },
+    "clinic.step-b-2": {
+      "en": "Mon-Sun: 9am to 1pm. Mon/Tues/Thurs: 2-5pm, 6-9pm.",
+      "zh": "周一至周日：上午9时至下午1时。周一 / 周二 / 周四：下午2时–5时，晚上6时–9时。"
+    },
+    "clinic.step-n-3": {
+      "en": "03",
+      "zh": null
+    },
+    "clinic.step-t-3": {
+      "en": "How to pay",
+      "zh": "付费方式"
+    },
+    "clinic.step-b-3": {
+      "en": "CHAS, MediSave, Pioneer and Merdeka Generation subsidies accepted.",
+      "zh": "接受 CHAS、保健储蓄，以及建国一代与立国一代津贴。"
+    },
+    "clinic.kicker-3": {
+      "en": "What to expect",
+      "zh": "就诊体验"
+    },
+    "clinic.h2": {
+      "en": "Unhurried consultations, kept on one record.",
+      "zh": "从容的问诊，<br>记录在同一份病历上。"
+    },
+    "clinic.body": {
+      "en": "Every visit is with the same family medicine specialist, so your history, medications and screening dates are already in front of the doctor when you sit down. Follow-ups, referrals and chronic reviews are planned rather than repeated from scratch.",
+      "zh": "每次就诊都由同一位家庭医学专科医生诊治，您的病史、用药与筛查日期在您坐下时已在医生面前。复诊、转介与慢性病跟进都有计划地安排，无需每次从头说起。"
+    },
+    "clinic.link-contact": {
+      "en": "Book an appointment",
+      "zh": "预约就诊"
+    },
+    "about.kicker-1": {
+      "en": "Your friendly neighbourhood family clinic",
+      "zh": "您身边的邻里家庭诊所"
+    },
+    "about.h1": {
+      "en": "Led by a family<br>medicine specialist.",
+      "zh": "由家庭医学<br>专科医生主理。"
+    },
+    "about.ph": {
+      "en": "Doctor portrait — work in progress",
+      "zh": "医生照片 — 准备中"
+    },
+    "about.kicker-2": {
+      "en": "Your doctor",
+      "zh": "主治医生"
+    },
+    "about.h2": {
+      "en": "Care for whole families,<br>not single visits.",
+      "zh": "照护整个家庭，<br>而非单次门诊。"
+    },
+    "about.body": {
+      "en": "A family medicine specialist is a doctor with advanced training in caring for whole families over years, not single visits — from a child's first vaccinations to a parent's chronic reviews and a grandparent's functional screening.",
+      "zh": "家庭医学专科医生受过深入的专科训练，照护的是整个家庭多年来的健康，而非单次门诊：从孩子的第一剂疫苗，到父母的慢性病复诊，再到年长者的功能评估。"
+    },
+    "about.li-1": {
+      "en": "Family Physician, College of Family Physicians Singapore",
+      "zh": "新加坡家庭医师学院 家庭医师"
+    },
+    "about.li-2": {
+      "en": "Physician Faculty, National University Health System",
+      "zh": "国立大学医学组织（NUHS）临床教员"
+    },
+    "about.li-3": {
+      "en": "Consultations in English and Mandarin",
+      "zh": "提供英语与华语咨询"
+    },
+    "about.li-4": {
+      "en": "Care for every age, on one record",
+      "zh": "全龄照护，同一份病历"
+    },
+    "about.note": {
+      "en": "Full profile and credentials published closer to opening.",
+      "zh": "完整的医生简介与专业资历将于开业前公布。"
+    },
+    "services.kicker": {
+      "en": "Services",
+      "zh": "服务项目"
+    },
+    "services.h1": {
+      "en": "What we look after.",
+      "zh": "我们的服务范围。"
+    },
+    "services.lede": {
+      "en": "General practice for every age and stage — acute illness, long-term conditions, vaccinations, screening and preventive care, all under one doctor.",
+      "zh": "面向各个年龄与人生阶段的全科医疗——急性疾病、长期慢性病、疫苗接种、健康筛查与预防保健，全部由同一位医生跟进。"
+    },
+    "hsg.kicker-1": {
+      "en": "Healthier SG",
+      "zh": null
+    },
+    "hsg.h1": {
+      "en": "One doctor,<br>one health plan.",
+      "zh": "一位医生，<br>一份健康计划。"
+    },
+    "hsg.lede": {
+      "en": "Healthier SG is Singapore's national programme pairing every resident with a family doctor for long-term preventive care. Enrolling with us keeps your screenings, vaccinations and chronic reviews with the same specialist.",
+      "zh": "Healthier SG 是新加坡的全国性计划，为每位居民配对一位家庭医生，提供长期的预防性照护。向我们登记，您的筛查、疫苗接种与慢性病复诊都会由同一位专科医生跟进。"
+    },
+    "hsg.kicker-2": {
+      "en": "How enrolment works",
+      "zh": "登记流程"
+    },
+    "hsg.step-n-1": {
+      "en": "01",
+      "zh": null
+    },
+    "hsg.step-t-1": {
+      "en": "Enrol",
+      "zh": "登记"
+    },
+    "hsg.step-b-1": {
+      "en": "Choose Cashew Family Medicine Clinic as your Healthier SG clinic through the HealthHub app or at the front desk.",
+      "zh": "通过 HealthHub 应用或到诊所柜台，选择凯秀全科为您的 Healthier SG 诊所。"
+    },
+    "hsg.step-n-2": {
+      "en": "02",
+      "zh": null
+    },
+    "hsg.step-t-2": {
+      "en": "First consultation",
+      "zh": "首次问诊"
+    },
+    "hsg.step-b-2": {
+      "en": "We review your history and agree a health plan covering screening, vaccinations and any long-term conditions.",
+      "zh": "我们会了解您的病史，共同制定涵盖筛查、疫苗接种与长期慢性病的健康计划。"
+    },
+    "hsg.step-n-3": {
+      "en": "03",
+      "zh": null
+    },
+    "hsg.step-t-3": {
+      "en": "Follow through",
+      "zh": "持续跟进"
+    },
+    "hsg.step-b-3": {
+      "en": "Reviews stay with the same doctor, with subsidised screenings and vaccinations under the programme.",
+      "zh": "复诊由同一位医生跟进，并享有计划下的筛查与疫苗接种津贴。"
+    },
+    "hsg.link-contact": {
+      "en": "Enrol with us",
+      "zh": "向我们登记"
+    },
+    "contact.kicker": {
+      "en": "Contact Us",
+      "zh": "联系我们"
+    },
+    "contact.h1": {
+      "en": "Find us at<br>Teck Whye.",
+      "zh": "在德惠<br>找到我们。"
+    },
+    "contact.step-n-1": {
+      "en": "ADDRESS",
+      "zh": "地址"
+    },
+    "contact.step-t-1": {
+      "en": "151 Jalan Teck Whye",
+      "zh": null
+    },
+    "contact.step-b-1": {
+      "en": "#01-21, Singapore 680151",
+      "zh": "#01-21，新加坡 680151"
+    },
+    "contact.step-n-2": {
+      "en": "HOURS",
+      "zh": "应诊时间"
+    },
+    "contact.step-t-2": {
+      "en": "7 days a week",
+      "zh": "每周七天"
+    },
+    "contact.step-b-2": {
+      "en": "Mon-Sun: 9am to 1pm<br>Mon/Tues/Thurs: 2-5pm, 6-9pm",
+      "zh": "周一至周日：上午9时至下午1时<br>周一 / 周二 / 周四：下午2时–5时，晚上6时–9时"
+    },
+    "contact.step-n-3": {
+      "en": "EMAIL",
+      "zh": "电邮"
+    },
+    "contact.step-t-3": {
+      "en": "<a href=\"mailto:admin@cashewfamilyclinic.sg\">admin@<wbr>cashewfamilyclinic.sg</a>",
+      "zh": null
+    },
+    "contact.step-b-3": {
+      "en": "Phone and online booking announced closer to opening.",
+      "zh": "电话与网上预约将于开业前公布。"
+    },
+    "band.h2": {
+      "en": "Cashew FMC:<br>Your family's health home",
+      "zh": "让凯秀全科成为<br>您全家的健康之家。"
+    },
+    "band.p": {
+      "en": "Enrol with us under Healthier SG and your care plan, screenings and chronic reviews stay with one doctor who knows your history.",
+      "zh": "通过 Healthier SG 向我们登记，您的健康计划、筛查与慢性病复诊都会交由同一位熟悉您病史的医生跟进。"
+    },
+    "band.lines": {
+      "en": "\n        151 Jalan Teck Whye #01-21, S680151<br>\n        Mon-Sun: 9am to 1pm<br>\n        Mon/Tues/Thurs: 2-5pm, 6-9pm<br>\n<a href=\"mailto:admin@cashewfamilyclinic.sg\" style=\"color:#fff\">admin@cashewfamilyclinic.sg</a>\n",
+      "zh": "151 Jalan Teck Whye #01-21, S680151<br>周一至周日：上午9时至下午1时<br>周一 / 周二 / 周四：下午2时–5时，晚上6时–9时<br><a href=\"mailto:admin@cashewfamilyclinic.sg\" style=\"color:#fff\">admin@cashewfamilyclinic.sg</a>"
+    },
+    "band.link-contact": {
+      "en": "Book an appointment",
+      "zh": "预约就诊"
+    },
+    "band.note": {
+      "en": "Phone and online booking announced closer to opening.",
+      "zh": "电话与网上预约将于开业前公布。"
+    },
+    "footer.copyright": {
+      "en": "© 2027 Cashew Family Medicine Clinic · 151 Jalan Teck Whye #01-21, S680151",
+      "zh": "© 2027 凯秀全科 · 151 Jalan Teck Whye #01-21, S680151"
+    },
+    "totop.label": {
+      "en": "Top",
+      "zh": "顶部"
+    }
+  }
+}

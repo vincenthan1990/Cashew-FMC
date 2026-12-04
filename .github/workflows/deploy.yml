@@ -1,0 +1,53 @@
+name: Deploy site
+
+# Runs when something lands on main — normally by merging a pull request that
+# already passed the checks in preview.yml. Builds the page and publishes it to
+# GitHub Pages at www.cashewfamilyclinic.sg.
+#
+# REQUIRED ONCE, BY HAND: Settings -> Pages -> "Build and deployment" ->
+# Source must be "GitHub Actions", not "Deploy from a branch". Until that is
+# changed this workflow succeeds but nothing goes live.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:        # lets you redeploy from the Actions tab without a commit
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Never let two deploys race; let a newer commit supersede an in-flight one.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      # build.mjs has no dependencies, so there is nothing to install.
+      - name: Build
+        run: node build.mjs --strict
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
